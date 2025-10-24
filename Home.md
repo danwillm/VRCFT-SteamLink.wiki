@@ -32,4 +32,23 @@ This means that there are 4 images (2 per eye consisting of one foveated and one
 
 <img width="500" height="1000" alt="stack" src="https://github.com/user-attachments/assets/420f4c13-d64b-4060-96c8-5040bc1915e1" />
 
+# Debug Graph
 
+The Steam Link Debug Graph (SteamVR Settings > Steam Link > Advanced Detail Debug) displays useful information relating to the current state of the streaming envionrnment.
+
+<img width="689" height="716" alt="image" src="https://github.com/user-attachments/assets/cfef09df-c72b-40dd-8096-73f6a22c2512" />
+
+The main area to focus on is the bottom graph, which shows the current latency between the application submitting a frame and the headset showing the image on the display. There is a reference on the left hand side which shows the time taken in milliseconds.
+
+<img width="747" height="776" alt="debugoverview" src="https://github.com/user-attachments/assets/1ef2815e-b4f3-41b0-aef4-d7070c6ae777" />
+
+The colors listed below give an indication of the time taken for the steps (along with the color code right at the bottom):
+
+DEnc (red): Time taken to encode a frame.
+DRx (purple): Time taken to transmit the video over wireless.
+DDec (green): Time taken to decode the image and submit it to the headset.
+ILU (grey): Time taken for the runtime to display the image.
+
+Note that the ILU is necersarilly high due to certain steps the runtime must do to display the image.
+
+Steam Link reduces it's overall latency by trying to start the pipeline between the application starting to render a frame, and the headset displaying that frame as late as possible to reduce time waiting in the pipeline. The absolute latest time that Steam Link can submit a frame and it be displayed "on-time" (without incurring a dropped frame) is drawn by the green line in the grey area. As wireless networks are unpredicatable, we leave a couple of milliseconds as a buffer in case of data arriving late, for example due to congestion on the network.
