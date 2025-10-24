@@ -44,10 +44,10 @@ The main area to focus on is the bottom graph, which shows the current latency b
 
 The colors listed below give an indication of the time taken for the steps (along with the color code right at the bottom):
 
-DEnc (red): Time taken to encode a frame.
-DRx (purple): Time taken to transmit the video over wireless.
-DDec (green): Time taken to decode the image and submit it to the headset.
-ILU (grey): Time taken for the runtime to display the image.
+DEnc (red): Time taken to encode a frame.  
+DRx (purple): Time taken to transmit the video over wireless.  
+DDec (green): Time taken to decode the image and submit it to the headset.  
+ILU (grey): Time taken for the runtime to display the image.  
 
 Note that the ILU is necersarilly high due to certain steps the runtime must do to display the image.
 
