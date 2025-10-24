@@ -38,7 +38,7 @@ The Steam Link Debug Graph (SteamVR Settings > Steam Link > Advanced Detail Debu
 
 <img width="689" height="716" alt="image" src="https://github.com/user-attachments/assets/cfef09df-c72b-40dd-8096-73f6a22c2512" />
 
-The main area to focus on is the bottom graph, which shows the current latency between the application submitting a frame and the headset showing the image on the display. There is a reference on the left hand side which shows the time taken in milliseconds.
+The main area to focus on is the bottom graph, which shows the current latency between the application submitting a frame and the headset showing the image on the display. There is a reference on the left hand side which shows the time taken in milliseconds. The top of the graph is the overall total latency between when the application submits the frame and the headset showing it on the display. In this case, around ~46ms.
 
 <img width="747" height="776" alt="debugoverview" src="https://github.com/user-attachments/assets/1ef2815e-b4f3-41b0-aef4-d7070c6ae777" />
 
